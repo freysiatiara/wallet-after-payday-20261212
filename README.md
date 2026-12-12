@@ -1,4 +1,6 @@
-# Your Wallet the Day After Payday: One Honest Line
+# wallet-after-payday-20261212
+
+Your Wallet the Day After Payday: One Honest Line
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22
 
